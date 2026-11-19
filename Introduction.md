@@ -4,8 +4,8 @@
 
 | Member | Student ID | Primary role | Code ownership |
 |--------|-----------|--------------|----------------|
-| Zuri Boucaud | 816 | Telemetry capture | `CompileTracker`, `ClassTracker`, `PackageTracker`, `InvocationTracker` |
-| Shurona Jackson | 816 | Editor activity + tests | `ActivityListener`, `ActivityTracker`, JUnit suites, `ConsoleSummary` |
+| Zuri Boucaud | 816044045 | Telemetry capture | `CompileTracker`, `ClassTracker`, `PackageTracker`, `InvocationTracker` |
+| Shurona Jackson | 816039853 | Editor activity + tests | `ActivityListener`, `ActivityTracker`, JUnit suites, `ConsoleSummary` |
 | Malik Blackman | 816045522 | Reporting and integration | `PDFReport`, `ChartElement`, `ReportElement` family, `ReportDataAggregator`, `MyExtension` |
 
 All three members contributed to design discussions, code review, and the
