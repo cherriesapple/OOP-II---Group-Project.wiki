@@ -1,6 +1,6 @@
 
 
-# Editor Activity Tracking
+
 
 ## Editor activation
 
