@@ -1,8 +1,5 @@
 
 
-
-# Build and Tests
-
 ## Build setup
 
 The Maven module is under `comp3607` and targets Java 21. It combines PDFBox, JFreeChart, iText layout, Jackson, BlueJ APIs, JavaFX controls, JUnit Jupiter, and Mockito; BlueJ is resolved from `lib/bluej.jar` because it is a system-scoped dependency.
