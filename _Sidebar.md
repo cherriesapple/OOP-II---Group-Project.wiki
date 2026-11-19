@@ -15,7 +15,7 @@
 - [Editor Activity Tracking](editor-activity-tracking)
 - [Class and Invocation Telemetry](class-and-invocation-telemetry)
 
-**Outputs**
+**Reporting**
 - [PDF Reports and Data Export](pdf-reports-and-data-export)
 
 **Evaluation**
