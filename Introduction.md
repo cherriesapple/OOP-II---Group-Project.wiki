@@ -2,7 +2,7 @@
 
 ## Team
 
-| Member | Student ID | Primary role | Code ownership |
+| Member | Student ID | Primary role | Contribution |
 |--------|-----------|--------------|----------------|
 | Zuri Boucaud | 816044045 | Telemetry capture | `CompileTracker`, `ClassTracker`, `PackageTracker`, `InvocationTracker` |
 | Shurona Jackson | 816039853 | Editor activity + tests | `ActivityListener`, `ActivityTracker`, JUnit suites, `ConsoleSummary` |
