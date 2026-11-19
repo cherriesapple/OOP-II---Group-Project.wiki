@@ -1,20 +1,4 @@
----
-type: telemetry
-title: Editor Activity Tracking
-description: Documents editor polling, edit-signal detection, idle detection, and three-minute activity buckets.
-tags: [telemetry, editor, activity]
-verified:
-  - by: openwiki/0.9.0
-    at: 2026-11-19T04:33:22.309Z
-sources:
-  - id: openwiki-source-92062e7cfa9a0992cc4b13b6
-    resource: repo://comp3607/src/main/java/bluej_extension/ActivityListener.java
-  - id: openwiki-source-831d5a0d9d4c5b1f86edbe49
-    resource: repo://comp3607/src/main/java/bluej_extension/ActivityTracker.java
-  - id: openwiki-source-7cc5dcf39e8c11b1366055a1
-    resource: repo://comp3607/src/test/java/bluej_extension/ActivityTrackerTest.java
-generated: { by: "copilot", at: "2026-11-19T04:33:22.309Z" }
----
+
 
 # Editor Activity Tracking
 
