@@ -21,5 +21,4 @@
 
 **Evaluation**
 - [Testing](Testing)
-- [Demo and Use Cases](Demo-and-Use-Cases)
 - [Build and Tests](build-and-tests)
