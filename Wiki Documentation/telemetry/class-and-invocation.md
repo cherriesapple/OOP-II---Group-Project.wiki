@@ -1,20 +1,4 @@
----
-type: telemetry
-title: Class and Invocation Telemetry
-description: Explains BlueJ package, class lifecycle, and program invocation event capture in the shared session model.
-tags: [telemetry, bluej, lifecycle]
-verified:
-  - by: openwiki/0.9.0
-    at: 2026-11-19T04:33:22.309Z
-sources:
-  - id: openwiki-source-1d505d6466b8f6cad7445102
-    resource: repo://comp3607/src/main/java/bluej_extension/ClassTracker.java
-  - id: openwiki-source-3ce5f90a408ecb1e371b9e3a
-    resource: repo://comp3607/src/main/java/bluej_extension/InvocationTracker.java
-  - id: openwiki-source-e1479614fb97260267fc4920
-    resource: repo://comp3607/src/main/java/bluej_extension/PackageTracker.java
-generated: { by: "copilot", at: "2026-11-19T04:33:22.309Z" }
----
+
 
 # Class and Invocation Telemetry
 
