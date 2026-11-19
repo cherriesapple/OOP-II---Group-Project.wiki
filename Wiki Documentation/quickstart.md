@@ -18,7 +18,7 @@ The suite uses JUnit Jupiter and Mockito to test activity, compile, class, packa
 
 ## Documentation map
 
-- Start with [Extension Lifecycle](architecture/extension-lifecycle.md) to follow startup, listener registration, and shutdown.
+- Start with [Extension Lifecycle](extension-lifecycle.md) to follow startup, listener registration, and shutdown.
 - Read [Session Data Model](architecture/session-model.md) before changing the exported JSON or report data contract.
 - Use [Compilation Telemetry](telemetry/compilation.md), [Editor Activity Tracking](telemetry/editor-activity.md), and [Class and Invocation Telemetry](telemetry/class-and-invocation.md) for event capture behavior.
 - Use [PDF Reports and Data Export](reporting/pdf-and-data-export.md) for output generation.
