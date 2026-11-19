@@ -1,8 +1,11 @@
 # Welcome to the OOP-II---Group-Project wiki!
 Collaborators:
-- Shurona Jackson
-- Zuri Boucaud
-- Malik Blackman
+
+| Member | Student ID | Primary role | Code ownership |
+|--------|-----------|--------------|----------------|
+| Zuri Boucaud | 816044045 | Telemetry capture | `CompileTracker`, `ClassTracker`, `PackageTracker`, `InvocationTracker` |
+| Shurona Jackson | 816039853 | Editor activity + tests | `ActivityListener`, `ActivityTracker`, JUnit suites, `ConsoleSummary` |
+| Malik Blackman | 816045522 | Reporting and integration | `PDFReport`, `ChartElement`, `ReportElement` family, `ReportDataAggregator`, `MyExtension` |
 
 Quick start guide - [Quickstart](quickstart)
 
