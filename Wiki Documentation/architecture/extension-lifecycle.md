@@ -1,20 +1,4 @@
----
-type: architecture
-title: Extension Lifecycle
-description: Describes how the BlueJ extension initializes telemetry listeners, shares session state, and finalizes the session on shutdown.
-tags: [architecture, bluej, lifecycle]
-verified:
-  - by: openwiki/0.9.0
-    at: 2026-11-19T04:33:22.309Z
-sources:
-  - id: openwiki-source-7560cb6cdbae133536322c2c
-    resource: repo://comp3607/src/main/java/bluej_extension/CompileTracker.java
-  - id: openwiki-source-c98920423ca03671681e171b
-    resource: repo://comp3607/src/main/java/bluej_extension/MyExtension.java
-  - id: openwiki-source-973114dc067e86eac6fa6a93
-    resource: repo://comp3607/src/main/java/bluej_extension/SessionModel.java
-generated: { by: "copilot", at: "2026-11-19T04:33:22.309Z" }
----
+
 
 # Extension Lifecycle
 
