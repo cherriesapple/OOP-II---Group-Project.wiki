@@ -1,6 +1,6 @@
 
 
-# Extension Lifecycle
+
 
 ## Responsibility and ownership
 
