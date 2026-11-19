@@ -1,5 +1,5 @@
 
-# Session Data Model
+
 
 ## Responsibility
 
