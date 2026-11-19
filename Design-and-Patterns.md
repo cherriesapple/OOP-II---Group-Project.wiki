@@ -48,7 +48,7 @@
 
 ## Design patterns
 
-### 1. Composite — `ReportElement` hierarchy
+### 1. Composite - `ReportElement` hierarchy
 
 **Where applied:** `ReportElement.java` (interface), `PageElement.java`
 (composite), `TextElement.java`, `ImageElement.java`, `TableElement.java`
@@ -60,7 +60,7 @@ image, and table objects. The page doesn't know or care what kind of
 child it's holding — it just calls `render()` and `getHeight()` on each.
 
 ```java
-// PDFReport.java — the client treats everything uniformly
+// PDFReport.java - the client treats everything uniformly
 PageElement page = new PageElement();
 page.addElement(new TextElement("2. User Activity Over Session", 16, true));
 page.addElement(new ImageElement(img, chartW, 220));
@@ -68,7 +68,7 @@ page.addElement(new TextElement("Summary", 13, true));
 ```
 
 ```java
-// PageElement.java — the composite
+// PageElement.java - the composite
 for (ReportElement element : elements) {
     element.render(stream, currentY);
     currentY -= element.getHeight() + 10;
@@ -96,7 +96,7 @@ bluej.addExtensionEventListener(activityListener);
 ```
 
 ```java
-// CompileTracker.java — the observer callback
+// CompileTracker.java - the observer callback
 @Override
 public void compileSucceeded(CompileEvent event) {
     numCompiles++;
@@ -112,7 +112,7 @@ actually change. Adding a new telemetry source (e.g. a
 `DebuggerListener` in a future BlueJ version) means writing one new
 class and one new registration line.
 
-### 3. Template Method — `Extension` lifecycle
+### 3. Template Method - `Extension` lifecycle
 
 **Where applied:** `MyExtension extends Extension` (BlueJ's abstract
 class). `Extension` defines the lifecycle slots — `startup(BlueJ)`,
@@ -120,7 +120,7 @@ class). `Extension` defines the lifecycle slots — `startup(BlueJ)`,
 fills in the details.
 
 ```java
-// MyExtension.java — overrides the template hooks
+// MyExtension.java - overrides the template hooks
 @Override public void startup(BlueJ bluej) { /* register listeners */ }
 @Override public void terminate() { /* flush session state */ }
 @Override public boolean isCompatible() { return getExtensionsAPIVersionMajor() >= 3; }
@@ -131,7 +131,7 @@ the extension having to hook into lifecycle internals. It also gives us
 a natural place to do the "flush on shutdown" step — `terminate()` — so
 we know the session model is complete before exporting.
 
-### Bonus — Factory Method in `ChartElement`
+### Factory Method in `ChartElement`
 
 `ChartElement.generateActivityChart(SessionModel)`,
 `generateCompileOutcomeChart(SessionModel)`, and
