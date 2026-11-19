@@ -1,7 +1,4 @@
----
-type: development
-title: Build and Tests
-description: Describes Maven configuration, Java and BlueJ dependencies, test coverage, packaging, and verification commands.
+
 
 
 # Build and Tests
