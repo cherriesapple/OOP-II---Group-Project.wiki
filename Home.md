@@ -1,5 +1,10 @@
 # Welcome to the OOP-II---Group-Project wiki!
-Quick start guide([Quickstart](quickstart))
+Collaborators:
+- Shurona Jackson
+- Zuri Boucaud
+- Malik Blackman
+
+Quick start guide - [Quickstart](quickstart)
 
 # Directory
 
