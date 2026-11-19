@@ -3,6 +3,7 @@
 **Overview**
 - [Home](Home)
 - [Introduction](Introduction)
+- [Quickstart](quickstart)
 - [Setup and Installation](Setup-and-Installation)
 
 **Architecture**
