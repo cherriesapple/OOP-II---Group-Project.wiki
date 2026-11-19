@@ -6,7 +6,7 @@
 - **Apache Maven 3.9+**. Check with `mvn -version`.
 - **BlueJ 5.x** (Extensions API v3). Check `MyExtension.isCompatible()`
   rejects anything older.
-- The BlueJ API jar is committed at `comp3607/lib/bluej.jar` — no
+- The BlueJ API jar is committed at `comp3607/lib/bluej.jar` - no
   separate download required.
 
 ## Step 1 - Build the extension
