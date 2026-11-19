@@ -40,7 +40,7 @@ Restart BlueJ. Under **Tools -> Preferences -> Extensions** you should see
 1. Open or create any BlueJ project.
 2. Edit classes, compile, run - the extension records everything
    silently in the background.
-3. Quit BlueJ (use **BlueJ → Quit**, not the OS window close - BlueJ
+3. Quit BlueJ (use **BlueJ -> Quit**, not the OS window close - BlueJ
    only fires `terminate()` on a clean quit).
 4. Open the project folder. Two files appear:
 
