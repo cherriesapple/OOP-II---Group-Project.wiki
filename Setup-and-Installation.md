@@ -32,7 +32,7 @@ Copy the JAR into BlueJ's `extensions` directory:
 | macOS | `/Applications/BlueJ.app/Contents/Resources/Java/extensions/` |
 | Linux | `/usr/share/bluej/lib/extensions/` |
 
-Restart BlueJ. Under **Tools → Preferences → Extensions** you should see
+Restart BlueJ. Under **Tools -> Preferences -> Extensions** you should see
 **Telemetry Extension** listed.
 
 ## Step 3 - Use it
@@ -40,7 +40,7 @@ Restart BlueJ. Under **Tools → Preferences → Extensions** you should see
 1. Open or create any BlueJ project.
 2. Edit classes, compile, run - the extension records everything
    silently in the background.
-3. Quit BlueJ (use **BlueJ → Quit**, not the OS window close — BlueJ
+3. Quit BlueJ (use **BlueJ → Quit**, not the OS window close - BlueJ
    only fires `terminate()` on a clean quit).
 4. Open the project folder. Two files appear:
 
@@ -69,7 +69,7 @@ report layout after a code change without relaunching BlueJ.
 | Symptom | Cause | Fix |
 |---------|-------|-----|
 | Extension does not appear in Preferences | JAR in the wrong folder, or Java version mismatch | Check the folder path above; run `java -version` to confirm Java 21 |
-| No PDF appears after quitting | BlueJ was force-killed | Use **BlueJ → Quit**; also confirm `src/files` exists and is writable |
+| No PDF appears after quitting | BlueJ was force-killed | Use **BlueJ -> Quit**; also confirm `src/files` exists and is writable |
 | PDF generated but charts are blank | Session had zero edits or zero compiles | Expected — empty sessions fall back to "No errors" / zero-point charts |
 | `NoClassDefFoundError` for PDFBox / JFreeChart | Maven shade step skipped | `mvn clean package` and use the shaded JAR, not `target/classes` |
 
