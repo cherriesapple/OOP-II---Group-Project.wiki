@@ -1,18 +1,3 @@
----
-type: quickstart
-title: Quickstart
-description: Orients contributors to the BlueJ telemetry extension, its build and test workflow, and the repository wiki's main topics.
-tags: [quickstart, build, bluej]
-verified:
-  - by: openwiki/0.9.0
-    at: 2026-11-19T04:33:22.309Z
-sources:
-  - id: openwiki-source-a891e24bbc55d5ed22987216
-    resource: repo://comp3607/pom.xml
-  - id: openwiki-source-c98920423ca03671681e171b
-    resource: repo://comp3607/src/main/java/bluej_extension/MyExtension.java
-generated: { by: "copilot", at: "2026-11-19T04:33:22.309Z" }
----
 
 # Quickstart
 
