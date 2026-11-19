@@ -18,17 +18,17 @@ four-page PDF report.
 
 ## What it captures
 
-- **Class lifecycle** — creation, modification, rename, removal
-- **Editor activity** — edit signals every 500 ms, idle gaps ≥180 s
-- **Compilation events** — success/failure, per-error category, line number
-- **Execution events** — normal exit, exception exit, user termination
-- **Package lifecycle** — project open/close
+- **Class lifecycle** - creation, modification, rename, removal
+- **Editor activity** - edit signals every 500 ms, idle gaps ≥180 s
+- **Compilation events** - success/failure, per-error category, line number
+- **Execution events** - normal exit, exception exit, user termination
+- **Package lifecycle** - project open/close
 
 ## Start here
 
-- **[Introduction](Introduction)** — team, roles, project scope
-- **[Setup and Installation](Setup-and-Installation)** — install into BlueJ in three steps
-- **[Design and Patterns](Design-and-Patterns)** — class diagram, patterns, SOLID analysis
+- **[Introduction](Introduction)** - team, roles, project scope
+- **[Setup and Installation](Setup-and-Installation)** - install into BlueJ in three steps
+- **[Design and Patterns](Design-and-Patterns)** - class diagram, patterns, SOLID analysis
 
 # Directory
 
