@@ -1,18 +1,3 @@
----
-type: architecture
-title: Session Data Model
-description: Defines the JSON session contract and its nested lifecycle, telemetry, derived, error, and activity structures.
-tags: [data-model, session, telemetry]
-verified:
-  - by: openwiki/0.9.0
-    at: 2026-11-19T04:33:22.309Z
-sources:
-  - id: openwiki-source-20a41b1c8faaf92d76bd4fe2
-    resource: repo://comp3607/src/main/java/bluej_extension/JsonExporter.java
-  - id: openwiki-source-973114dc067e86eac6fa6a93
-    resource: repo://comp3607/src/main/java/bluej_extension/SessionModel.java
-generated: { by: "copilot", at: "2026-11-19T04:33:22.309Z" }
----
 
 # Session Data Model
 
