@@ -1,6 +1,4 @@
----
-type: reporting
-title: PDF Reports and Data Export
+
 
 
 # PDF Reports and Data Export
