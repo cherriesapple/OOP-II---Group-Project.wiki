@@ -20,8 +20,8 @@
                          │
                          ▼
               ┌──────────────────────┐
-              │   SessionModel        │  shared mutable state
-              │   + Jackson annotations│
+              │   SessionModel       │  shared mutable state
+              │                      │
               └──────────┬───────────┘
                          │
        ┌─────────────────┴─────────────────┐
@@ -43,81 +43,8 @@
                                                       PDF
 ```
 
-## Class diagram
 
-```mermaid
-classDiagram
-    class Extension { <<abstract>> }
-    class MyExtension {
-        -SessionModel session
-        -CompileTracker compileTracker
-        -ClassTracker classTracker
-        -PackageTracker packageTracker
-        -InvocationTracker invocationTracker
-        -ActivityListener activityListener
-        +startup(BlueJ)
-        +terminate()
-    }
 
-    class SessionModel {
-        +SessionData sessionData
-        +List~ClassLifecycleEvent~ classLifecycle
-        +List~TelemetryEvent~ events
-        +Derived derived
-    }
-
-    class CompileListener { <<interface>> }
-    class ClassListener { <<interface>> }
-    class PackageListener { <<interface>> }
-    class InvocationFinishedListener { <<interface>> }
-    class ExtensionEventListener { <<interface>> }
-
-    class CompileTracker
-    class ClassTracker
-    class PackageTracker
-    class InvocationTracker
-    class ActivityListener
-    class ActivityTracker
-
-    class ReportElement { <<interface>> +render() +getHeight() }
-    class TextElement
-    class ImageElement
-    class TableElement
-    class PageElement
-
-    class PDFReport
-    class ChartElement
-    class ReportDataAggregator
-    class ReportData
-    class JsonExporter
-
-    Extension <|-- MyExtension
-    CompileListener <|.. CompileTracker
-    ClassListener <|.. ClassTracker
-    PackageListener <|.. PackageTracker
-    InvocationFinishedListener <|.. InvocationTracker
-    ExtensionEventListener <|.. ActivityListener
-
-    ReportElement <|.. TextElement
-    ReportElement <|.. ImageElement
-    ReportElement <|.. TableElement
-    ReportElement <|.. PageElement
-    PageElement o-- ReportElement
-
-    MyExtension --> SessionModel
-    CompileTracker --> SessionModel
-    ClassTracker --> SessionModel
-    PackageTracker --> SessionModel
-    InvocationTracker --> SessionModel
-    ActivityListener --> ActivityTracker
-    ActivityTracker --> SessionModel
-
-    PDFReport --> ReportElement
-    PDFReport --> ReportDataAggregator
-    PDFReport --> ChartElement
-    PDFReport --> SessionModel
-    ReportDataAggregator --> ReportData
-```
 
 ## Design patterns
 
