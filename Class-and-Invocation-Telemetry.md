@@ -1,6 +1,6 @@
 
 
-# Class and Invocation Telemetry
+
 
 ## Class lifecycle
 
